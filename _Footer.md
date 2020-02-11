@@ -1,1 +1,1 @@
-[Go to the website](https://soaringgecko.github.io/8K-image-search/)
+[The website](https://soaringgecko.github.io/8K-image-search/)
