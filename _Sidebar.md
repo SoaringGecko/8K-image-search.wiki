@@ -1,9 +1,9 @@
 ## Pages
-* [Custom Size](https://soaringgecko.github.io/8K-image-search/custom-size/)
+* [Custom Size](https://soaringgecko.github.io/8K-image-search/)
 
 * [4K image](https://soaringgecko.github.io/8K-image-search/4k/)
 
-* [8K image](https://soaringgecko.github.io/8K-image-search/)
+* [8K image](https://soaringgecko.github.io/8K-image-search/8k)
 
 * [10K image](https://soaringgecko.github.io/8K-image-search/10k/)
 
